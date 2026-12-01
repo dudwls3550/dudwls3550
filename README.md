@@ -16,12 +16,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-![dudwls3550's GitHub stats](https://github-readme-stats.vercel.app/api?username=dudwls3550&show_icons=true&theme=default)
-
----
-
 ## ✨ 한 마디
 
 > 데이터로 세상을 이해하고,  
